@@ -376,12 +376,6 @@ atl = ATL(store=YourCustomStore())
 
 **MIT License** - Free for commercial and personal use.
 
-**Support Options:**
-- 📖 [Documentation](docs/)
-- 💬 [GitHub Discussions](discussions)
-- 🐛 [Issue Tracker](issues)
-- 📧 enterprise@atl-framework.com
-
 ---
 
 ## 🎉 Why ATL Matters
