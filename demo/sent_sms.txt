@@ -1,0 +1,2 @@
+TO: +1234567890 | MESSAGE: Appointment confirmed for June 15
+TO: +1987654321 | MESSAGE: Appointment confirmed for June 16

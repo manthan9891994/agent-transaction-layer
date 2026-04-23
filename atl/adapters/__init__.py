@@ -1,0 +1,1 @@
+# atl/adapters/__init__.py

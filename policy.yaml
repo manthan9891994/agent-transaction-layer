@@ -1,0 +1,36 @@
+# policy.yaml
+# Only loaded when risk_scoring=True in ATL init.
+
+approval_threshold: 0.7
+default_risk_score: 0.3
+
+tools:
+  reserve_slot:
+    risk_score: 0.6
+    requires_approval: false
+    notes: "Blocks hospital resources"
+
+  charge_insurance:
+    risk_score: 0.8
+    requires_approval: true
+    notes: "Financial transaction — requires approval"
+
+  assign_doctor:
+    risk_score: 0.7
+    requires_approval: true
+    notes: "Assigns medical professional"
+
+  send_sms_reminder:
+    risk_score: 0.3
+    requires_approval: false
+    notes: "Patient notification — low risk"
+
+  create_ehr_record:
+    risk_score: 0.9
+    requires_approval: true
+    notes: "Creates permanent medical record"
+
+  delete_ehr_record:
+    risk_score: 0.95
+    requires_approval: true
+    notes: "Destructive — always require human sign-off"
